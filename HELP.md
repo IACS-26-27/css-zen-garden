@@ -1,0 +1,15 @@
+# CSS Zen Garden help
+
+## Begin with the existing demos
+
+- [Mr. Hinkle's Zen Garden CodePen collection](https://codepen.io/collection/OyVeGb): worked CSS experiments.
+- [Starter CodePen sketch](https://codepen.io/thinkle-iacs/pen/LEPYNPm?editors=1100): useful for quick experiments; your assignment repository is where you submit.
+- [Past student work](https://iacs-zen-garden.netlify.app/): compare different compositions using identical HTML.
+- [CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors), [Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout), [media queries](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries), and [pseudo-elements](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-elements).
+- [Preview and save help](SandboxOverview.md).
+
+## Video coverage
+
+No linked Zen Garden-specific YouTube walkthrough was found in the reviewed starter, current project folder, or project unit plan. The CodePen demos are examples, not confirmed videos. Ask Mr. Hinkle for a video if you need one; do not assume the Business Card or Imitation playlists show this setup.
+
+Useful short recordings to add: (1) accept/open/preview/commit with Classroom50 and the github.dev + Pages fallback; (2) read the fixed HTML and select sections in DevTools; (3) build a CSS-only menu that works on keyboard/touch and with View All; (4) switch three designs and manage relative assets, credits, and responsive checks.

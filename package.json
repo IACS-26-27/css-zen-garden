@@ -1,0 +1,9 @@
+{
+  "name": "css-zen-garden",
+  "version": "1.0.0",
+  "private": true,
+  "description": "2026\u201327 Web Design static HTML/CSS project",
+  "scripts": {
+    "start": "node tools/serve.mjs"
+  }
+}
