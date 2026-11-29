@@ -1,21 +1,36 @@
-# CSS Zen Garden rubric — 2026–27
+# CSS Zen Garden rubric — 2026–27 draft
 
-Use the criteria below together with your finished design, source code, and your own explanation. A pile of advanced properties does not earn mastery by itself.
+This draft follows the five design categories discussed with Mr. Hinkle. It uses the existing 3 / 4 scale; weights have not been assigned.
 
 | Criterion | Meeting the standard (3) | Mastery (4) |
 | --- | --- | --- |
-| CSS-only design | Create one complete, distinct design using the supplied HTML and script unchanged. Customize typography, palette, spacing, and layout. | Make deliberate, cohesive design choices throughout; explain how the fixed HTML influenced your solution. |
-| CRAG | Use Contrast, Repetition, Alignment, and Grouping to establish readable hierarchy and related sections. | Apply CRAG consistently and with attention to detail, including secondary content and menus. |
-| Typography, color, and imagery | Text is legible; links are distinguishable; colors and any images support the theme. Account for every heading and section. | Thoughtful font pairing, line lengths, line heights, palette, and purposeful imagery or CSS artwork reinforce the design. External fonts/images are optional. |
-| Layout and navigation | All content and all three sidebar menus remain reachable. Design links, Next Designs, View All Designs, and View CSS work. Keyboard focus is visible. Check both a short menu and the expanded sample list. | Handle the long menu gracefully with a coherent layout and clear hover/focus states. Use suitable CSS techniques and explain the choices. |
-| Code, sources, and understanding | CSS is organized; fill in Design by, Design name, and License. Cite sources and all AI assistance in CSS comments. Explain your selectors and layout decisions in your own words. | Organize and comment the code thoughtfully, explain revisions, and visibly integrate concise credit using a pseudo-element when outside resources or AI were used. Keep full URLs/details in comments. No invented citations are needed for wholly original work. |
+| Creative and unique concept | Develop a recognizable concept that guides the design beyond the starter's appearance. Colors, imagery or CSS artwork, and text treatments belong to that concept. | Develop a distinctive interpretation with original, specific details. The concept feels coherent throughout rather than relying on a single decorative effect. |
+| Overall layout and impression | The page reads as an intentionally designed composition. Major regions have clear roles, spacing and proportions are deliberate, and the design makes an impression as a whole. | Create a strong, cohesive visual impression with carefully balanced hierarchy, proportions, space, and focal points. Secondary sections receive the same design attention as the opening view. |
+| Typography and text treatments | Choose type, sizes, weights, line heights, and line lengths deliberately. Headings and body text have clear roles, and the text is readable and consistent with the concept. | Treat text with particular care: refined hierarchy, spacing, pairing, and details strengthen both readability and the concept. Custom fonts or effects serve a purpose rather than substituting for typographic decisions. |
+| CRAG | Use Contrast, Repetition, Alignment, and Grouping to make relationships clear. Related content belongs together, alignments are deliberate, repeated treatments establish unity, and contrast directs attention. | Apply CRAG consistently and precisely across the composition and within individual sections. Explain how specific choices establish relationships, rhythm, and emphasis. |
+| Menu design and usability | Design the selector, archives, and resources as intentional interfaces that fit the concept. Links are easy to identify and use; the menu remains usable with the expanded design list. | Make navigation feel integral to the design, with refined organization, spacing, and useful interaction states. Long menus remain coherent and usable, and visual effects support navigation. |
+
+## Project conditions
+
+Use the supplied HTML and preview script unchanged; create the design in CSS. Keep the page content and the three menus available. Fill in the stylesheet's design metadata and cite sources and all AI assistance in CSS comments. These conditions apply alongside the design criteria rather than adding a separate design score.
 
 ## Honors extension
 
-Meet the mastery criteria. Create **three meaningfully different designs** in `style.css`, `style2.css`, and `style3.css`, using **at least two layout approaches**. Each design must adapt intentionally at phone, tablet, and desktop widths (try 375, 768, and 1440 CSS pixels plus widths between). At least one includes thoughtful advanced CSS such as animation, transitions, transforms, or pseudo-elements. Preserve usability and respect reduced-motion preferences when adding motion.
+Carry forward the prior project's honors expectations: three meaningfully different designs in `style.css`, `style2.css`, and `style3.css`, using at least two approaches to layout. Make the designs responsive. At least one design uses an advanced CSS feature thoughtfully, such as animation, transitions, transforms, or pseudo-elements.
 
-## Evidence and submission
+Responsiveness is an honors requirement in this draft. It is not an additional small-screen grading requirement for every student.
 
-Commit and push your files to your own Classroom50 repository. In `TODO.md`, record what you checked, what you changed, and what you can explain. Verify both the GitHub source and published preview. Put image/font assets in `assets/` and use relative `url("assets/filename")` paths from the root CSS files. Leave unused extra styles as templates if you are completing one design; do not represent them as finished work.
+## Submission
 
-Basic readable access on small screens is expected of everyone. The honors extension adds intentional responsive composition across all three designs. Do not hide required content or replace the HTML with a screenshot. CSS generated text is for decoration or brief credit, not replacing the supplied content.
+Commit and push your work to your own assignment repository. Follow `TODO.md` to record your design decisions and checks. Keep sources and AI acknowledgments in each design's CSS.
+
+## Walkthroughs
+
+[Mr. Hinkle's Zen Garden video playlist](https://www.youtube.com/playlist?list=PLWyTYcmscS2c)
+
+## Earlier rubric sources
+
+- [Prior starter README and rubric](https://github.com/thinkle-iacs/iacs-zen-garden-project#rubric): the previous 3 / 4 criteria and honors requirements.
+- [Older CSS Zen Garden rubric Sheet](https://docs.google.com/spreadsheets/d/1T6qh-1nAyQdQFC-P0sXuYKayaOhl-EYZiBK1a8fq6Ss/edit): Design, CSS, and Self Direction, including typography, colors, and menu design.
+
+The five-row rubric above is a new draft based on the current discussion, not a transcription of either earlier source.

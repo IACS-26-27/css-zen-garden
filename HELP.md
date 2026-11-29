@@ -1,5 +1,9 @@
 # CSS Zen Garden help
 
+## Zen Garden video walkthroughs
+
+[Mr. Hinkle’s Zen Garden playlist](https://www.youtube.com/playlist?list=PLWyTYcmscS2c) — includes the getting-started/basic-layout walkthrough.
+
 ## Begin with the existing demos
 
 - [Mr. Hinkle's Zen Garden CodePen collection](https://codepen.io/collection/OyVeGb): worked CSS experiments.
@@ -21,9 +25,3 @@ These titles and IDs were confirmed on [Tom Hinkle’s channel](https://www.yout
 - [Recipe HTML Project: Using Custom Fonts](https://www.youtube.com/watch?v=8ZNWtIIP4AE): typography prerequisite.
 - [Business Card — Box Model walkthrough](https://www.youtube.com/watch?v=XK9zmsrAQ8E) and [Flex Box Layout walkthrough](https://www.youtube.com/watch?v=xO-r13zDBHk): reusable layout prerequisites.
 - [Imitation Project playlist](https://www.youtube.com/playlist?list=PLZyDHluZ21uY): positioning/layout support. Its broad AI workflow belongs to Imitation; follow Zen Garden’s coaching rules here.
-
-## Zen Garden video gap
-
-No linked Zen Garden-specific YouTube walkthrough was found in the reviewed starter, current project folder, or project unit plan. The CodePen demos are examples, not confirmed videos. Ask Mr. Hinkle for a video if you need one; do not assume the Business Card or Imitation playlists show this setup.
-
-Useful short recordings to add: (1) accept/open/preview/commit with Classroom50 and the github.dev + Pages fallback; (2) read the fixed HTML and select sections in DevTools; (3) build a CSS-only menu that works on keyboard/touch and with View All; (4) switch three designs and manage relative assets, credits, and responsive checks.

@@ -94,8 +94,9 @@ ban on grid or fixed positioning.
 - Check all three sidebar menus and use **View All Designs** to test a long sample
   list. Links must stay reachable with keyboard, mouse, and touch, with visible
   keyboard focus. Do not rely on hover alone.
-- Check narrow and wide screens; for honors, check phone, tablet, desktop, and
-  intermediate widths across the designs. Respect reduced-motion preferences
+- Check the intended presentation size. Responsiveness is an honors requirement;
+  for honors, check phone, tablet, desktop, and intermediate widths across the
+  designs. Respect reduced-motion preferences
   when adding motion and keep reading/navigation usable.
 - You may use browser tools if available, but report exactly what you observed.
   Distinguish your checks from my personal checks. Never invent screenshots,
