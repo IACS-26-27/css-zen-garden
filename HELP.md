@@ -8,6 +8,10 @@
 - [CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors), [Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout), [media queries](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries), and [pseudo-elements](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-elements).
 - [Preview and save help](SandboxOverview.md).
 
+## Existing course video
+
+The current Drive project folder contains a Google Vids file called [CSS Zen Garden Start](https://docs.google.com/videos/d/1K5kzp1OJG_yg7aYhi8wVv06LUEFK7sRk7kn2Kf0nqEA/edit). Its playback and content could not be verified during preparation because Google required renewed sign-in. Ask Mr. Hinkle whether it covers the current workflow. It is not a confirmed YouTube tutorial.
+
 ## Video coverage
 
 No linked Zen Garden-specific YouTube walkthrough was found in the reviewed starter, current project folder, or project unit plan. The CodePen demos are examples, not confirmed videos. Ask Mr. Hinkle for a video if you need one; do not assume the Business Card or Imitation playlists show this setup.
