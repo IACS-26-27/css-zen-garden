@@ -4,7 +4,7 @@
 
 - [Mr. Hinkle's Zen Garden CodePen collection](https://codepen.io/collection/OyVeGb): worked CSS experiments.
 - [Starter CodePen sketch](https://codepen.io/thinkle-iacs/pen/LEPYNPm?editors=1100): useful for quick experiments; your assignment repository is where you submit.
-- [Past student work](https://iacs-zen-garden.netlify.app/): compare different compositions using identical HTML.
+- [Past student work](https://zen-garden.innovationcharter.org/): compare different compositions using identical HTML.
 - [CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors), [Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout), [media queries](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries), and [pseudo-elements](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-elements).
 - [Preview and save help](SandboxOverview.md).
 

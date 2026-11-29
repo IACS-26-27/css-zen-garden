@@ -1,6 +1,6 @@
 # CSS Zen Garden — 2026–27
 
-Create your own CSS design for the [IACS CSS Zen Garden](https://iacs-zen-garden.netlify.app/). Everyone starts with the same HTML: your design work happens in CSS.
+Create your own CSS design for the [IACS CSS Zen Garden](https://zen-garden.innovationcharter.org/). Everyone starts with the same HTML: your design work happens in CSS.
 
 ## Start here
 
@@ -30,5 +30,5 @@ Use AI for explanation, debugging, and small CSS examples you understand. This r
 
 - [Project help and tutorial inventory](HELP.md)
 - [Mr. Hinkle's Zen Garden CodePen demos](https://codepen.io/collection/OyVeGb)
-- [Past student designs](https://iacs-zen-garden.netlify.app/)
+- [Past student designs](https://zen-garden.innovationcharter.org/)
 - [Original CSS Zen Garden](https://www.csszengarden.com/)
