@@ -24,6 +24,11 @@ Cite sources and AI help in each stylesheet's header and near generated code. Us
 
 ## Working with AI
 
+For a chatbot such as Gemini or ChatGPT, copy the full [AGENTS.md](AGENTS.md) into
+the conversation first. Then describe your concept, sketch, and the specific part
+you want help with. Paste the relevant HTML and CSS when the chatbot cannot see
+your repository. The same instructions guide coding assistants inside your editor.
+
 Use AI for explanation, debugging, and small CSS examples you understand. This retains the Zen Garden project's coaching policy: do not ask AI to write a complete design. Cite the tool, date, request, and what you checked. Explain your own selectors and design choices. The Imitation Project's broader AI permissions do not automatically apply here.
 
 ## Help
