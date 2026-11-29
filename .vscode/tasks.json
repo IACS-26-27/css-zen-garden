@@ -2,7 +2,7 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "Start Live Server",
+      "label": "Start Preview",
       "type": "shell",
       "command": "npm",
       "args": [
