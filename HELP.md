@@ -12,13 +12,9 @@
 - [CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors), [Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout), [media queries](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries), and [pseudo-elements](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-elements).
 - [Preview and save help](SandboxOverview.md).
 
-## Existing course video
-
-The current Drive project folder contains a Google Vids file called [CSS Zen Garden Start](https://docs.google.com/videos/d/1K5kzp1OJG_yg7aYhi8wVv06LUEFK7sRk7kn2Kf0nqEA/edit). Its playback and content could not be verified during preparation because Google required renewed sign-in. Ask Mr. Hinkle whether it covers the current workflow. It is not a confirmed YouTube tutorial.
-
 ## Reusable YouTube help from Mr. Hinkle
 
-These titles and IDs were confirmed on [Tom Hinkle’s channel](https://www.youtube.com/@thinkleiacs/videos). Topic fit is based on the published titles; playback/content has not been fully reviewed for this assignment.
+Here are some videos from past projects still likely to be useful:
 
 - [Editing with Github.dev tools](https://www.youtube.com/watch?v=GZlBAJI6UH8): relevant to the no-Codespaces editing fallback; use alongside this starter’s Pages/preview instructions.
 - [Recipe HTML Project: Using the Inspector](https://www.youtube.com/watch?v=ILSQ_bK5qFQ): inspect fixed HTML and CSS rules.
